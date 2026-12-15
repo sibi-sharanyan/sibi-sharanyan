@@ -1,16 +1,21 @@
-# Hello! 👋👋
+# Hi, I'm Sibi 👋
 
-I am _Sibi Sharanyan_. I'm working remotely as a **Full Stack Developer** 🚀 for a US-based tech startup. I'm highly skilled with **JavaScript/TypeScript** 💻 and all its associated runtimes. I've worked for various startups in the past and have built applications from scratch with modern web technologies. I'm someone who is always on the lookout for modern tools that would improve the experience of both the developers and end-users. I'm a huge _Productivity nerd_ who constantly tries to implement workflows and processes that would help me improve my productivity as a developer.
+I'm an AI-native full-stack engineer. I like joining startups early and turning rough ideas into products people depend on, and I've been doing that for 7 years across web, desktop, mobile and backend.
 
+I work agent-first: AI agents help me build, test and ship production software fast, while I focus on the architecture, the product decisions and the details that make it work for users.
 
-### 🎊 Few of my awesome projects:
-- GlitchReel - Bug reporting tool that integrates with your web app
-- Snackalytics - Chrome extension to analyse and give metrics on order history from food delivery apps [(link)](https://chromewebstore.google.com/detail/zomato-swiggy-spending-ca/ldgegkoaijbakkmcfcjofbaaoknjbedj)
-- Tamil Wordle - The popular word game in the Tamil language
+### Things I've built
+
+- [Snackalytics](https://snackalytics.sibibuilds.com): a Chrome extension that shows what you spend on Swiggy and Zomato. 20,000+ users, 4.4★
+- [sirpi](https://github.com/sibi-sharanyan/sirpi): lets each user of your web app reshape it for themselves
+- [GlitchReel](https://glitchreel.sibibuilds.com): an in-app bug reporter with screen recording, console and network logs
+- [ClipTrail](https://cliptrail.sibibuilds.com): a privacy-first clipboard manager for Mac
+- [Tamil Wordle](https://wordle.sibibuilds.com): Wordle, in Tamil
+
+I'm also a productivity nerd, always trying new tools and workflows.
+
+[sibibuilds.com](https://sibibuilds.com) · [LinkedIn](https://www.linkedin.com/in/sibi-sharanyan) · [X](https://x.com/sibi_sharanyan)
+
+<br>
 
 <img width="570" height="400" alt="image" src="https://github.com/user-attachments/assets/e7df617b-1e35-454c-ad2d-d0322bbd5f2c" />
-
-
-
-
-
