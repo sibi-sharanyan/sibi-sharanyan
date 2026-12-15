@@ -7,7 +7,7 @@ I work agent-first: AI agents help me build, test and ship production software f
 ### Things I've built
 
 - [Snackalytics](https://chromewebstore.google.com/detail/zomato-swiggy-spending-ca/ldgegkoaijbakkmcfcjofbaaoknjbedj): a Chrome extension that shows what you spend on Swiggy and Zomato. 20,000+ users, 4.4★
-- [Sirpi](https://github.com/sibi-sharanyan/sirpi): lets each user of your web app reshape it for themselves
+- [Sirpi](https://sirpi.sibibuilds.com/): lets each user of your web app reshape it for themselves
 - [GlitchReel](https://glitchreel.sibibuilds.com): an in-app bug reporter with screen recording, console and network logs
 - [ClipTrail](https://cliptrail.sibibuilds.com): a privacy-first clipboard manager for Mac
 - [Tamil Wordle](https://wordle.sibibuilds.com): Wordle, in Tamil
